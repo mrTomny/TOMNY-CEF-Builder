@@ -1,12 +1,14 @@
-## Purpose and scope
+Заполняйте на русском или английском. / Use Russian or English.
 
-## Changes
+## Цель и область изменений / Purpose and scope
 
-## Verification (commands, environment, results)
+## Изменения / Changes
 
-## Risks and rollback
+## Проверка: команды, среда, результаты / Verification: commands, environment, results
 
-- [ ] No unrelated changes or private data
-- [ ] Documentation updated
-- [ ] Upstream licenses and security constraints preserved
-- [ ] Unverified behavior explicitly marked
+## Риски и откат / Risks and rollback
+
+- [ ] Нет посторонних изменений или личных данных / No unrelated changes or private data
+- [ ] Документация обновлена на обоих языках / Documentation updated in both languages
+- [ ] Лицензии и ограничения безопасности сохранены / Upstream licenses and security constraints preserved
+- [ ] Непроверенное поведение отмечено / Unverified behavior explicitly marked

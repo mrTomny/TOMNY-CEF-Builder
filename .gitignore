@@ -1,4 +1,4 @@
-# Local build workspaces / generated outputs
+# Локальные пространства и результаты сборки / Local build workspaces and generated outputs
 /chromium_git/
 /depot_tools/
 /workspaces/

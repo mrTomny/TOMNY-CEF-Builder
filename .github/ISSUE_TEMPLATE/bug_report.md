@@ -1,19 +1,22 @@
 ---
-name: Bug report
-about: Report reproducible failures without personal data
+name: "Ошибка / Bug report"
+about: "Воспроизводимая ошибка без личных данных / Reproducible failure without personal data"
 labels: bug
 ---
 
-## Description
+Заполняйте на русском или английском. / Use Russian or English.
 
-## Version / commit and environment
+## Описание / Description
 
-## Steps to reproduce
+## Версия, коммит и среда / Version, commit and environment
 
-## Expected / actual behavior
+## Шаги воспроизведения / Steps to reproduce
 
-## Sanitized log excerpt and exit code
+## Ожидаемое и фактическое поведение / Expected and actual behavior
 
-## Workaround / rollback
+## Обезличенный фрагмент журнала и код завершения / Sanitized log excerpt and exit code
 
-Do not attach credentials, user profiles or full unsanitized logs. Report security vulnerabilities privately.
+## Обходное решение и откат / Workaround and rollback
+
+Не прикладывайте учётные данные, профили и необезличенные журналы. Об уязвимостях сообщайте приватно.
+Do not attach credentials, user profiles or full unsanitized logs. Report vulnerabilities privately.

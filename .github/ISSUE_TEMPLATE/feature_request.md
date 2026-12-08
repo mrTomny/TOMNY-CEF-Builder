@@ -1,15 +1,17 @@
 ---
-name: Feature request
-about: Propose an improvement
+name: "Предложение / Feature request"
+about: "Предложить улучшение / Propose an improvement"
 labels: enhancement
 ---
 
-## Problem
+Заполняйте на русском или английском. / Use Russian or English.
 
-## Proposed behavior
+## Проблема / Problem
 
-## Alternatives
+## Предлагаемое поведение / Proposed behavior
 
-## Compatibility, security and resource implications
+## Альтернативы / Alternatives
 
-## Acceptance criteria
+## Совместимость, безопасность, ресурсы / Compatibility, security and resource implications
+
+## Критерии приёмки / Acceptance criteria
