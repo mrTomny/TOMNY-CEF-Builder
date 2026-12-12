@@ -12,7 +12,7 @@
 
 Это результаты определённых сценариев, не гарантия всех функций. Повторный запуск полного лицензированного ZIP на чистой Windows, полная компиляция новой среды и реальное RC4 → 0.1.0 через GitHub ещё не подтверждены.
 
-### Воспроизведение после импорта
+### Воспроизведение
 ```powershell
 python .\release-tools\tests\test_first_run.py .\scripts\TOMNY-CEF-SourceManager.py
 ```
@@ -30,7 +30,7 @@ Windows-тесты патча требуют соответствующей ус
 
 These are specific scenario results, not a guarantee of all functionality. A fresh Windows run of the final licensed ZIP, a complete new-workspace compilation and a live RC4 → 0.1.0 GitHub update are not yet confirmed.
 
-### Reproduce after import
+### Reproduce
 ```powershell
 python .\release-tools\tests\test_first_run.py .\scripts\TOMNY-CEF-SourceManager.py
 ```

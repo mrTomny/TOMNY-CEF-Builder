@@ -10,7 +10,8 @@
 | Первый запуск, проверка совместимости, создание среды | Приняты |
 | Реестр сред | Принят RC4 |
 | GPL v3 и комплект 0.1.0 | Приняты владельцем |
-| Импорт исходников, аудит, публикация | Текущий этап |
+| Импорт исходников | Выполнен |
+| Аудит итогового дерева и публикация | Текущий этап |
 | Реальное обновление, повторная Sandbox-проверка лицензированного ZIP | Предстоит |
 | Полный цикл новой среды | Не испытан |
 | Сопровождение, дополнительные версии | После приёмки; без обещания сроков |
@@ -27,7 +28,8 @@
 | First run, compatibility checks, bootstrap | Accepted |
 | Workspace registry | RC4 accepted |
 | GPL v3 and 0.1.0 release kit | Owner accepted |
-| Source import, audit, publication | Current stage |
+| Source import | Completed |
+| Final tree review and publication | Current stage |
 | Live update, repeat Sandbox check of licensed ZIP | Pending |
 | End-to-end new workspace build | Untested |
 | Maintenance and additional revisions | After acceptance; no promised dates |

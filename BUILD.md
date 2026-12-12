@@ -5,7 +5,7 @@
 ## Русский
 
 ### Запускатель
-После импорта исходников клонируйте репозиторий в отдельный каталог. Windows x64, Windows PowerShell 5.1, системный .NET Framework 4.x и 64-битный csc.exe. Chromium, Git и Visual Studio не нужны именно для сборки запускателя (Git нужен для клонирования). EXE не должен существовать до запуска команды.
+Клонируйте репозиторий в отдельный каталог. Windows x64, Windows PowerShell 5.1, системный .NET Framework 4.x и 64-битный csc.exe. Chromium, Git и Visual Studio не нужны именно для сборки запускателя (Git нужен для клонирования). EXE не должен существовать до запуска команды.
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\TOMNY-CEF-BuildLauncher.ps1" -Output "$PWD\TOMNY CEF Builder.exe" -Icon "$PWD\scripts\TOMNY-CEF-Builder.ico"
@@ -20,7 +20,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\TOMNY-CEF-Bui
 ## English
 
 ### Launcher
-After source import, clone into a separate directory. Windows x64, Windows PowerShell 5.1, system .NET Framework 4.x and its 64-bit csc.exe are required. Chromium, Git and Visual Studio are not required for compiling the launcher itself (Git is needed to clone). The output EXE must not exist.
+Clone into a separate directory. Windows x64, Windows PowerShell 5.1, system .NET Framework 4.x and its 64-bit csc.exe are required. Chromium, Git and Visual Studio are not required for compiling the launcher itself (Git is needed to clone). The output EXE must not exist.
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\TOMNY-CEF-BuildLauncher.ps1" -Output "$PWD\TOMNY CEF Builder.exe" -Icon "$PWD\scripts\TOMNY-CEF-Builder.ico"

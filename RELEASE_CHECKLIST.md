@@ -8,7 +8,7 @@
 - [x] RC4, Sandbox до GPL-интеграции, GPL-интеграция приняты владельцем.
 - [x] Комплект 4/4 SHA-256; 30/30 исходников совпадают с бинарным ZIP; 20/20 offline Python.
 - [x] Предварительный аудит трёх прежних коммитов и известных шаблонов секретов.
-- [ ] Импорт точных исходников и инструментов; проверить итоговое дерево и коммит.
+- [x] Импорт точных исходников и инструментов; сверка Git-объектов с архивом.
 - [ ] Повторить запуск именно лицензированного ZIP на чистой Windows.
 - [ ] Проверить происхождение ресурсов, права распространения, приватный канал безопасности.
 - [ ] Владелец явно согласовал публичный доступ и публикацию.
@@ -26,7 +26,7 @@
 - [x] RC4, pre-license Sandbox and GPL integration accepted by owner.
 - [x] Kit SHA-256 4/4; source/binary parity 30/30; offline Python 20/20.
 - [x] Preliminary audit of the three previous commits and known secret patterns.
-- [ ] Import exact source and tools; verify resulting tree and commit.
+- [x] Import exact source and tools; verify Git objects against the archive.
 - [ ] Repeat first run of the licensed ZIP on clean Windows.
 - [ ] Review resource provenance, redistribution rights and private security channel.
 - [ ] Owner explicitly approves public visibility and publication.

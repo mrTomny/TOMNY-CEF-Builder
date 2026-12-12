@@ -13,7 +13,7 @@
 7. GN: сначала предпросмотр и проверка без сборки, затем явное применение. «Не задано явно» не равно «выключено». Дистрибутивы: SDK, Runtime, PDB; проверка целостности и запуска не заменяет полную приёмку.
 8. О программе: лицензия доступна офлайн. Обновление требует согласия; перед установкой завершите активные операции, закройте другие окна, не выключайте ПК. При ошибке смотрите журнал.
 
-Полное русское руководство экспортированного комплекта: documentation/USER_GUIDE_RU.md (после импорта). См. [ограничения](README.md#русский).
+Полное русское руководство экспортированного комплекта: documentation/USER_GUIDE_RU.md. См. [ограничения](README.md#русский).
 
 ---
 
@@ -28,4 +28,4 @@
 7. GN: preview and validate without building, then explicitly apply. “Not explicitly set” does not mean disabled. Distributions: SDK, Runtime, PDB; integrity and launch checks do not replace full acceptance.
 8. About: license is available offline. Updates require consent; finish active operations, close other windows and do not shut down during installation. Consult the update log on failure.
 
-See [limitations](README.md#english). The exact exported Russian manual is preserved in documentation/USER_GUIDE_RU.md after import.
+See [limitations](README.md#english). The exact exported Russian manual is preserved in documentation/USER_GUIDE_RU.md.

@@ -1,0 +1,32 @@
+PASS: 30/30 payload hashes and exact previous-version hashes.
+PASS: only About.ps1 modified.
+PASS: RC4 updater core/check/runner are byte-identical.
+PASS: full embedded GPL and notice match source text after newline normalization.
+PASS: 11 Python modules parsed.
+test_default_resources (__main__.FirstRunTests.test_default_resources) ... ok
+test_existing_target_rejected (__main__.FirstRunTests.test_existing_target_rejected) ... ok
+test_existing_workspace_policy_preserved (__main__.FirstRunTests.test_existing_workspace_policy_preserved) ... ok
+test_failed_tools_checkout_no_attach_config (__main__.FirstRunTests.test_failed_tools_checkout_no_attach_config) ... ok
+test_inside_application_rejected (__main__.FirstRunTests.test_inside_application_rejected) ... ok
+test_new_workspace_without_config (__main__.FirstRunTests.test_new_workspace_without_config) ... ok
+test_no_config_in_legacy_mode (__main__.FirstRunTests.test_no_config_in_legacy_mode) ... ok
+test_other_revision_not_preparable (__main__.FirstRunTests.test_other_revision_not_preparable) ... ok
+test_pin_mismatch (__main__.FirstRunTests.test_pin_mismatch) ... ok
+test_saved_policy_and_adapter_inherited (__main__.FirstRunTests.test_saved_policy_and_adapter_inherited) ... ok
+test_api_fallback (__main__.NetworkTests.test_api_fallback) ... ok
+test_cache_catalog (__main__.NetworkTests.test_cache_catalog) ... ok
+test_curl_fallback (__main__.NetworkTests.test_curl_fallback) ... ok
+test_expired_and_invalid_cache (__main__.NetworkTests.test_expired_and_invalid_cache) ... ok
+test_git_retry (__main__.NetworkTests.test_git_retry) ... ok
+test_http_redirect_rejected (__main__.NetworkTests.test_http_redirect_rejected) ... ok
+test_no_api_on_certificate_failure (__main__.NetworkTests.test_no_api_on_certificate_failure) ... ok
+test_oversize_response_not_accepted (__main__.NetworkTests.test_oversize_response_not_accepted) ... ok
+test_reset_retry (__main__.NetworkTests.test_reset_retry) ... ok
+test_tls_failure_no_curl (__main__.NetworkTests.test_tls_failure_no_curl) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.067s
+
+OK
+
+NOT TESTED: Windows PowerShell parser, WinForms, atomic file replacement, real Windows execution, native EXE self-test, ZIP export on Windows, real GitHub update. These run on Windows except the manual acceptance tests.

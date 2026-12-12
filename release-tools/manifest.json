@@ -1,0 +1,164 @@
+{
+  "package": "TOMNY CEF Builder 0.1.0 - GPLv3 Integration",
+  "version": "0.1.0",
+  "release_tag": "v0.1.0",
+  "files": [
+    {
+      "path": "scripts/Start-TOMNY-CEF-Builder.vbs",
+      "sha256": "4f7fafec0a5d41ac7906d16810f2e18127fe92ff44bc89019b6c2871637879c6",
+      "original_sha256": "4f7fafec0a5d41ac7906d16810f2e18127fe92ff44bc89019b6c2871637879c6"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-About.ps1",
+      "sha256": "7e1180f20bb23b187495df312f375e2f096672eecdf5fa8c2e5f821c9f2b138a",
+      "original_sha256": "ac0cf59dd02fc77aeb98b308f46edaf2a10a7dce1bebd997cd8604dbe3110fa7"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-AcceptanceProcess.py",
+      "sha256": "be89a8c606939a961790f2caf3e1c252ac56ab6d3dc58b71ffdc67a3603994fa",
+      "original_sha256": "be89a8c606939a961790f2caf3e1c252ac56ab6d3dc58b71ffdc67a3603994fa"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-AttachWorkspace.ps1",
+      "sha256": "d1361499c1dfd33706ac6cb48dfc128f30cacc53810dfe29530095ec1c74c656",
+      "original_sha256": "d1361499c1dfd33706ac6cb48dfc128f30cacc53810dfe29530095ec1c74c656"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-Brand.ps1",
+      "sha256": "d8d9783254230df854fbfa9b539ba0a12d70697f37d5a8d1eaeb89281f33f55d",
+      "original_sha256": "d8d9783254230df854fbfa9b539ba0a12d70697f37d5a8d1eaeb89281f33f55d"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-Build.ps1",
+      "sha256": "a2e0e550bcf6ff68c5750493f1db300c55ca5a12e34c0dc0bca623afa7fa7fe4",
+      "original_sha256": "a2e0e550bcf6ff68c5750493f1db300c55ca5a12e34c0dc0bca623afa7fa7fe4"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-BuildLauncher.ps1",
+      "sha256": "a63d90ca472fc71f691f64a9b5d3ac2bd7c347c5163c5cf2f61be0be7d2585e2",
+      "original_sha256": "a63d90ca472fc71f691f64a9b5d3ac2bd7c347c5163c5cf2f61be0be7d2585e2"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-Builder.ico",
+      "sha256": "e292628062fefcaf42e7db7bb096f93f9b7909fda5a57aa77841272679837cc9",
+      "original_sha256": "e292628062fefcaf42e7db7bb096f93f9b7909fda5a57aa77841272679837cc9"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-CompilationTiming.ps1",
+      "sha256": "19059bfac3d974532e67a8f50e2650e625dd6464674b902b2ca536997836fa46",
+      "original_sha256": "19059bfac3d974532e67a8f50e2650e625dd6464674b902b2ca536997836fa46"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-GnConfig.ps1",
+      "sha256": "fbf2b49b5b5ca11b1a9afc4ddfdad6a0ada2b51642339444e8b6ec8fad2bd055",
+      "original_sha256": "fbf2b49b5b5ca11b1a9afc4ddfdad6a0ada2b51642339444e8b6ec8fad2bd055"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-GnConfig.py",
+      "sha256": "6f1080e84670cc35446626c29eaa4d5d91e8050ffd8427785bfa4b5da5559f45",
+      "original_sha256": "6f1080e84670cc35446626c29eaa4d5d91e8050ffd8427785bfa4b5da5559f45"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-Launcher.cs",
+      "sha256": "76012688d7f9f6115f8d86eebe9cf0ffbb1ff6683dd4ff44bdc0032703348365",
+      "original_sha256": "76012688d7f9f6115f8d86eebe9cf0ffbb1ff6683dd4ff44bdc0032703348365"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-Management.ps1",
+      "sha256": "02463e16d6c9867cdea540346ebb13b4eb1aa19c52a4bfdc67a99894b0bd3b7a",
+      "original_sha256": "02463e16d6c9867cdea540346ebb13b4eb1aa19c52a4bfdc67a99894b0bd3b7a"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-Management.py",
+      "sha256": "5d4d81a33f8ee116ef0a154a3449155b9b2939b0190bab4680f3bbfab3797efc",
+      "original_sha256": "5d4d81a33f8ee116ef0a154a3449155b9b2939b0190bab4680f3bbfab3797efc"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-MediaBuild.py",
+      "sha256": "32922da8105fbefef02452a3ca101d620ad020952bfff96e1eca59d96eb14079",
+      "original_sha256": "32922da8105fbefef02452a3ca101d620ad020952bfff96e1eca59d96eb14079"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-Notify.ps1",
+      "sha256": "eea3e2388f1fa19055e57158c168b23c3e0e9837db33d78befc51fd4fa41c694",
+      "original_sha256": "eea3e2388f1fa19055e57158c168b23c3e0e9837db33d78befc51fd4fa41c694"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-Release.py",
+      "sha256": "9fe8c206d22cf5280a80ad1ac171b4edc0263a33c69ec1e5c21c7c6cbebfe3aa",
+      "original_sha256": "9fe8c206d22cf5280a80ad1ac171b4edc0263a33c69ec1e5c21c7c6cbebfe3aa"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-ReleaseOperation.py",
+      "sha256": "2de8431fc3223f8bf4346f054a0103ac9c6fc862631047ae5771e35e63e40996",
+      "original_sha256": "2de8431fc3223f8bf4346f054a0103ac9c6fc862631047ae5771e35e63e40996"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-RuntimeAcceptance.py",
+      "sha256": "5c2345eb01e1173bc414eb430550f0309741f49c03561a5052572802dd4980b4",
+      "original_sha256": "5c2345eb01e1173bc414eb430550f0309741f49c03561a5052572802dd4980b4"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-SdkRelease.py",
+      "sha256": "5f7b3cd3f87f5eaba73038b5bb26d60f575487d4715f5ad3821a65986944faa0",
+      "original_sha256": "5f7b3cd3f87f5eaba73038b5bb26d60f575487d4715f5ad3821a65986944faa0"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-SourceManager.ps1",
+      "sha256": "d363ddc21ad4fea9639143f2075dc794ca4d5c589dad9682625a2e5017346721",
+      "original_sha256": "d363ddc21ad4fea9639143f2075dc794ca4d5c589dad9682625a2e5017346721"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-SourceManager.py",
+      "sha256": "6cad2a0181d8559df494be786e1cd865a7cab06ffe1c3a9257bc8f4697acf52e",
+      "original_sha256": "6cad2a0181d8559df494be786e1cd865a7cab06ffe1c3a9257bc8f4697acf52e"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-UiPoll.ps1",
+      "sha256": "d898ce650104fccfd9853a981d0091534b23decd1caa17b1d58c56d53a0cda89",
+      "original_sha256": "d898ce650104fccfd9853a981d0091534b23decd1caa17b1d58c56d53a0cda89"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-UiSnapshot.ps1",
+      "sha256": "b7acbb057dbe45f3bb1b53415720ee22f00d5d52a9702a002cd86bd1a817ac5f",
+      "original_sha256": "b7acbb057dbe45f3bb1b53415720ee22f00d5d52a9702a002cd86bd1a817ac5f"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-Universal.py",
+      "sha256": "dd529d453e4509af5e1eedad0c48dee079aa7cd2a6ed3978d2b8cdf63047f663",
+      "original_sha256": "dd529d453e4509af5e1eedad0c48dee079aa7cd2a6ed3978d2b8cdf63047f663"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-UpdateCheck.ps1",
+      "sha256": "98697f6edc35ca953b37ece1187a484585e1ffa2ae66aafd354f21d1b5d4a913",
+      "original_sha256": "98697f6edc35ca953b37ece1187a484585e1ffa2ae66aafd354f21d1b5d4a913"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-UpdateCore.ps1",
+      "sha256": "5aa9989a4e028759adc70182fe7ee73959430b0c7f8971c4d7a05c2fa769472c",
+      "original_sha256": "5aa9989a4e028759adc70182fe7ee73959430b0c7f8971c4d7a05c2fa769472c"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-UpdateRunner.ps1",
+      "sha256": "c67b60f79ea8c2aa75d61f60dbf3afa4c6aff4653157a375277dffb8bcb8f7a6",
+      "original_sha256": "c67b60f79ea8c2aa75d61f60dbf3afa4c6aff4653157a375277dffb8bcb8f7a6"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-VerifyRelease.ps1",
+      "sha256": "7effb6526b0992cfcdbab86101d0f684543525b0e38477ce732bd9503af01d21",
+      "original_sha256": "7effb6526b0992cfcdbab86101d0f684543525b0e38477ce732bd9503af01d21"
+    },
+    {
+      "path": "scripts/TOMNY-CEF-VerifyRelease.py",
+      "sha256": "252848bccd80ca8be3640f7d4b88b47b3f1ef3804e7488b256605b3188241b5e",
+      "original_sha256": "252848bccd80ca8be3640f7d4b88b47b3f1ef3804e7488b256605b3188241b5e"
+    }
+  ],
+  "original_executable_identity": "0.1.0 RC.3 (native EXE hash unavailable; verify product, version and self-test)",
+  "license": "GPL-3.0-only",
+  "changed_files": [
+    "scripts/TOMNY-CEF-About.ps1"
+  ],
+  "license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+  "notice_sha256": "b73b348bba552213bb69bef491bf59b112e1ba509c901e414bc7090aa42e30a4"
+}

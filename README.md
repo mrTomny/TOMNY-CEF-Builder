@@ -25,7 +25,7 @@
 ### Ограничения
 Автоматическая подготовка ограничена CEF 8127 / Chromium 158.0.8127.108. Другие ветки доступны справочно; полный цикл загрузки и компиляции новой среды и реальное обновление через GitHub пока не испытаны. Это не готовый движок и не браузер. Локальные патчи движка не переносятся автоматически. 
 
-Исходники соответствующего выпуска поставляются отдельным архивом; перед публикацией необходимо импортировать scripts, release-tools и documentation в Git. [Сборка](BUILD.md) · [Руководство](USER_GUIDE.md) · [Проверки](TESTING.md) · [Лицензия](LICENSE) · [Уведомления](NOTICE).
+Точные исходники выпуска находятся в scripts, инструменты сборки и экспорта — в release-tools, документация комплекта — в documentation. Соответствующие исходники также поставляются отдельным архивом. [Сборка](BUILD.md) · [Руководство](USER_GUIDE.md) · [Проверки](TESTING.md) · [Лицензия](LICENSE) · [Уведомления](NOTICE).
 
 Движок TOMNY CEF — отдельный проект; GPL Builder не перелицензирует CEF, Chromium или сторонние инструменты.
 
@@ -54,7 +54,7 @@ Once published, download [release v0.1.0](https://github.com/mrTomny/TOMNY-CEF-B
 ### Limitations
 Automatic bootstrap is restricted to CEF 8127 / Chromium 158.0.8127.108. Other branches are informational; full download and compilation from a fresh workspace and a live GitHub update remain untested. This is not a ready-made engine or browser. Local engine patches are not automatically transferred.
 
-Corresponding source ships as a separate archive; import scripts, release-tools and documentation into Git before publication. [Build](BUILD.md) · [User guide](USER_GUIDE.md) · [Testing](TESTING.md) · [License](LICENSE) · [Notice](NOTICE).
+Exact release source is in scripts, build and export tools in release-tools, and package documentation in documentation. Corresponding source also ships as a separate archive. [Build](BUILD.md) · [User guide](USER_GUIDE.md) · [Testing](TESTING.md) · [License](LICENSE) · [Notice](NOTICE).
 
 TOMNY CEF is a separate project; the Builder GPL does not relicense CEF, Chromium or third-party tools.
 
