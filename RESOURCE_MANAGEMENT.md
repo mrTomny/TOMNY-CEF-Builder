@@ -4,18 +4,14 @@
 
 ## Русский
 
-Локальный прототип использует бюджет ЦП Windows Job Object и приоритет. Текущая конфигурация предусматривает четыре параллельные задачи, лимиты 25% и 50% испытывались. Лимит не ограничивает частоту и не гарантирует скорость; короткие интервалы измерения могут отличаться от интервалов контроля. Параллелизм и приоритет независимы. Не выводить число задач из процента ЦП.
+CPU-бюджет Windows Job Object, приоритет и число параллельных задач — независимые настройки. Пресеты и ручной выбор; число задач вступает в силу при следующей попытке, при превышении логических ЦП требуется предупреждение. Лимит не является целевой загрузкой, ограничением частоты или гарантией скорости. Сохранённая политика наследуется новой средой; существующие конфигурации не меняются автоматически.
 
-Цель: количество задач, процессорное время, commit/working set ОЗУ, активное время/задержка диска, температура при надёжном поддерживаемом датчике, скользящая скорость. Трафик адаптера/диска считать общесистемным до атрибуции. Не выдумывать датчики. Тепловое управление добровольное, ограниченное, с безопасным отказом, гистерезисом и задержкой между изменениями.
-
-Статичные индикаторы. Итог Siso динамичен, остаток = всего минус выполнено; накопленный прогресс приблизительный, успех только после проверки. Сравнивать одну ревизию и конфигурацию, а не только число задач. Соблюдать резерв ОЗУ/диска, без неявных перезапусков и автоматической очистки.
+Фоновый мониторинг снижает нагрузку UI; при недоступности отображаются последние снимки. Сетевой адаптер выбирается отдельно, его трафик общесистемный. Прогресс Siso и суммарное время имеют ограничения, особенно при старой истории и линковке. Учитывать резервы диска/памяти. Не выполнять неявную очистку или перезапуск. Автоматический тепловой регулятор не заявлен как реализованный.
 
 ---
 
 ## English
 
-Local prototype uses Windows Job Object CPU budgeting and priority controls. The current build was configured with four parallel jobs; reported 25% and 50% CPU budgets have been exercised during compilation. A CPU cap is not a clock limit or a guarantee of throughput; short sampling intervals can differ from enforcement windows. Parallelism and process priority are independent. Do not infer actual job count from CPU percentage.
+Windows Job Object CPU budget, process priority and parallel job count are independent settings. Presets and manual selection; job count applies on the next attempt, with a warning above logical CPU count. CPU budget is not target utilization, a clock limit or a throughput guarantee. New workspaces inherit saved policy; existing configuration is not changed automatically.
 
-Target: expose job count, CPU time, memory commit/working set, disk active time/latency, temperatures when a reliable supported sensor exists, and rolling task throughput. Show adapter/disk traffic as system-wide unless attributed to the build. No fabricated sensor values. Thermal controls should be opt-in, bounded and fail safely; hysteresis and cooldown to prevent oscillation.
-
-Keep progress static. Siso totals change; estimate remaining as total minus completed, report cumulative estimates as approximate and only mark success after verified completion. Measure against the same revision/configuration, not task count alone. Respect RAM/disk reserves; avoid implicit job restarts. No automatic cleanup.
+Background polling reduces UI load; last snapshots are displayed when monitoring is unavailable. Network adapter selection is separate and its traffic is system-wide. Siso progress and cumulative timing have limitations, especially for old history and linking. Respect disk/RAM reserves. No implicit cleanup or restart. Automated thermal regulation is not claimed as implemented.

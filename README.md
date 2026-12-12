@@ -4,35 +4,59 @@
 
 ## Русский
 
-Графический инструмент управления сборкой CEF от TOMNY LABS. [English](#english).
+**Разработчик создаёт. Builder собирает.**
 
-### Состояние
-На 08.12.2026 локальный прототип PowerShell/WinForms управляет первой сборкой Windows x64: ограничение ЦП, приоритет, журналы, мониторинг и управление остановкой/возобновлением. Тёмный интерфейс, накопленный прогресс и планирование будущих сборок подготовлены отдельным патчем, но ещё не установлены на активную сборку. Исходники сборщика пока не импортированы в этот репозиторий.
+Графический менеджер подготовки и сборки Chromium Embedded Framework (CEF) от TOMNY Labs. Windows x64, переносимый комплект, GPL-3.0-only.
 
-### Цель
-Выбор версии CEF, каталогов исходников и дистрибутивов; диагностика среды; загрузка, компиляция, упаковка и проверка. Автоматизация этих этапов для произвольных версий пока не завершена.
+### 0.1.0
+Функциональность принята владельцем; первый запуск финальной версии до интеграции лицензии прошёл Windows Sandbox (10/10), интеграция GPL — 13/13 на Windows. Релизный комплект сформирован. Публикация и проверка сетевого обновления ещё впереди.
 
-[Руководство](USER_GUIDE.md) · [Архитектура](ARCHITECTURE.md) · [Дорожная карта](ROADMAP.md). Движок: [TOMNY CEF](https://github.com/mrTomny/TOMNY-CEF).
+- Выбор и проверка совместимых ревизий, подготовка отдельной рабочей среды.
+- Реестр рабочих сред, выбор при запуске, независимые настройки.
+- Управление загрузкой, подготовкой, компиляцией, паузой и продолжением.
+- Лимит ЦП, параллелизм, приоритет, мониторинг, журналы, GN-диагностика.
+- Инструменты упаковки SDK/Runtime, проверки целостности и запуска.
+- Проверка обновлений, SHA-256, подтверждение установки и откат.
+- Полный текст GPL v3 в окне «О программе».
 
-Лицензирование рассматривается. Публичного релиза пока нет.
+### Установка
+После публикации скачайте [релиз v0.1.0](https://github.com/mrTomny/TOMNY-CEF-Builder/releases/tag/v0.1.0), проверьте SHA256SUMS.txt, распакуйте TOMNY-CEF-Builder-win-x64.zip целиком и запустите TOMNY CEF Builder.exe. EXE неподписан. Не отделяйте его от scripts. Первый запуск не требует готового Chromium. Для сборки движка нужны отдельные инструменты.
+
+### Ограничения
+Автоматическая подготовка ограничена CEF 8127 / Chromium 158.0.8127.108. Другие ветки доступны справочно; полный цикл загрузки и компиляции новой среды и реальное обновление через GitHub пока не испытаны. Это не готовый движок и не браузер. Локальные патчи движка не переносятся автоматически. 
+
+Исходники соответствующего выпуска поставляются отдельным архивом; перед публикацией необходимо импортировать scripts, release-tools и documentation в Git. [Сборка](BUILD.md) · [Руководство](USER_GUIDE.md) · [Проверки](TESTING.md) · [Лицензия](LICENSE) · [Уведомления](NOTICE).
+
+Движок TOMNY CEF — отдельный проект; GPL Builder не перелицензирует CEF, Chromium или сторонние инструменты.
 
 ---
 
 ## English
 
-A resource-aware graphical build manager for Chromium Embedded Framework by TOMNY LABS.
+**Developers create. Builder builds.**
 
-[Русская версия](README_RU.md) · [User guide](USER_GUIDE.md) · [Roadmap](ROADMAP.md)
+A graphical manager for preparing and building Chromium Embedded Framework (CEF), by TOMNY Labs. Windows x64, portable package, GPL-3.0-only.
 
-**Status: private development preview, 2026-12-08.** The current PowerShell / Windows Forms controller is being exercised on a real Windows x64 build. Source code and downloadable Builder releases are not yet imported into this repository.
+### 0.1.0
+Owner acceptance completed; the final build before license integration passed Windows Sandbox first-run acceptance (10/10), and GPL integration passed 13/13 on Windows. Release assets are prepared. Publication and a live network update test are pending.
 
-Current local prototype: background builds, CPU budget and priority, progress monitoring, pause/resume controls, diagnostics and logs. The separate notification add-on and combined dark UI / cumulative progress / future-build planner patch require local validation; the combined patch is not installed on the active build.
+- Compatible revision discovery and validation, isolated workspace bootstrap.
+- Persistent workspace registry, startup selection and independent settings.
+- Download, prepare, compile, pause and resume controls.
+- CPU budget, parallel jobs, priority, monitoring, logs and GN diagnostics.
+- SDK/Runtime packaging, integrity and launch checks.
+- Update checks, SHA-256 verification, installation confirmation and rollback.
+- Full offline GPL v3 text in About.
 
-Target: choose a compatible CEF revision, select a workspace and output directory, check prerequisites, download, compile, package and validate without monopolizing a desktop PC. Multi-version orchestration and automated packaging are planned, not operational claims.
+### Installation
+Once published, download [release v0.1.0](https://github.com/mrTomny/TOMNY-CEF-Builder/releases/tag/v0.1.0), verify SHA256SUMS.txt, extract all of TOMNY-CEF-Builder-win-x64.zip and launch TOMNY CEF Builder.exe. The executable is unsigned. Keep scripts beside it. First-run UI requires no prepared Chromium tree; building the engine needs separate tooling.
 
-The companion [TOMNY CEF](https://github.com/mrTomny/TOMNY-CEF) repository owns engine-specific patches and binary distributions. Builder must work independently of Genesis and never silently modify an active workspace.
+### Limitations
+Automatic bootstrap is restricted to CEF 8127 / Chromium 158.0.8127.108. Other branches are informational; full download and compilation from a fresh workspace and a live GitHub update remain untested. This is not a ready-made engine or browser. Local engine patches are not automatically transferred.
 
-See [architecture](ARCHITECTURE.md), [resource management](RESOURCE_MANAGEMENT.md), [version management](VERSION_MANAGEMENT.md) and [release checklist](RELEASE_CHECKLIST.md). Licensing decision pending.
+Corresponding source ships as a separate archive; import scripts, release-tools and documentation into Git before publication. [Build](BUILD.md) · [User guide](USER_GUIDE.md) · [Testing](TESTING.md) · [License](LICENSE) · [Notice](NOTICE).
+
+TOMNY CEF is a separate project; the Builder GPL does not relicense CEF, Chromium or third-party tools.
 
 ## Документация / Documentation
 
@@ -42,15 +66,16 @@ See [architecture](ARCHITECTURE.md), [resource management](RESOURCE_MANAGEMENT.m
 | [Сборка](BUILD.md#русский) | [Build](BUILD.md#english) |
 | [Инструкции для агентов](AGENTS.md#русский) | [Agent instructions](AGENTS.md#english) |
 | [История изменений](CHANGELOG.md#русский) | [Changelog](CHANGELOG.md#english) |
-| [Участие в разработке](CONTRIBUTING.md#русский) | [Contributing](CONTRIBUTING.md#english) |
-| [Проверка лицензий](LICENSE_REVIEW.md#русский) | [License review](LICENSE_REVIEW.md#english) |
-| [Контроль релиза](RELEASE_CHECKLIST.md#русский) | [Release checklist](RELEASE_CHECKLIST.md#english) |
+| [Участие](CONTRIBUTING.md#русский) | [Contributing](CONTRIBUTING.md#english) |
+| [Лицензирование](LICENSE_REVIEW.md#русский) | [License review](LICENSE_REVIEW.md#english) |
+| [Релиз](RELEASE_CHECKLIST.md#русский) | [Release checklist](RELEASE_CHECKLIST.md#english) |
+| [Ресурсы](RESOURCE_MANAGEMENT.md#русский) | [Resource management](RESOURCE_MANAGEMENT.md#english) |
 | [Дорожная карта](ROADMAP.md#русский) | [Roadmap](ROADMAP.md#english) |
 | [Безопасность](SECURITY.md#русский) | [Security](SECURITY.md#english) |
 | [Тестирование](TESTING.md#русский) | [Testing](TESTING.md#english) |
 | [Сторонние компоненты](THIRD_PARTY_NOTICES.md#русский) | [Third-party notices](THIRD_PARTY_NOTICES.md#english) |
-| [Управление ресурсами](RESOURCE_MANAGEMENT.md#русский) | [Resource management](RESOURCE_MANAGEMENT.md#english) |
-| [Управление версиями](VERSION_MANAGEMENT.md#русский) | [Version management](VERSION_MANAGEMENT.md#english) |
-| [Руководство пользователя](USER_GUIDE.md#русский) | [User guide](USER_GUIDE.md#english) |
+| [Руководство](USER_GUIDE.md#русский) | [User guide](USER_GUIDE.md#english) |
+| [Версии](VERSION_MANAGEMENT.md#русский) | [Version management](VERSION_MANAGEMENT.md#english) |
+| [Примечания релиза](RELEASE_NOTES.md#русский) | [Release notes](RELEASE_NOTES.md#english) |
 
-**Языки / Languages:** RU и EN равноправны; обновлять оба раздела одновременно. / Russian and English have equal standing; update both sections together.
+Русский и английский равноправны. / Russian and English have equal standing.

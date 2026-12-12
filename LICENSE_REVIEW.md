@@ -4,18 +4,14 @@
 
 ## Русский
 
-**Статус: ожидает решения владельца и проверки прав распространения.**
+Владелец утвердил GPL v3 для собственного кода и ресурсов Builder (SPDX: GPL-3.0-only). [LICENSE](LICENSE) и [NOTICE](NOTICE) соответствуют релизному комплекту. Полный текст лицензии встроен в About. Не добавлять файлы внутрь строгого ZIP обновления: LICENSE, NOTICE и соответствующие исходники публикуются рядом с бинарным архивом в одном релизе. Сохранять доступ к соответствующим исходникам без дополнительной платы.
 
-Единая лицензия проекта не выбрана. Отсутствие LICENSE не предоставляет права публичного использования. Сторонний код сохраняет исходные лицензии; перелицензирование дерева не подразумевается.
-
-Перед публикацией: инвентаризировать собственный и сторонний код, проверить условия, уведомления, обязательства по исходникам/предложению их получения, правила компонентов Microsoft и мультимедиа; согласовать лицензию собственного кода с владельцем, документировать исключения и проверить содержимое каждого пакета. Сохранять исходные лицензии. Это не юридическое разрешение на распространение.
+Сторонние инструменты, движок, кодеки и системные компоненты сохраняют собственные условия. Архив Builder не содержит деревьев CEF/Chromium, SDK/Runtime движка или системных бинарников. Проверка происхождения ресурсов и применимых условий отдельной поставки остаётся обязательной. Это не юридическое заключение.
 
 ---
 
 ## English
 
-Status: **PENDING OWNER DECISION / REDISTRIBUTION REVIEW**.
+Owner approved GPL v3 for Builder's own code and resources (SPDX: GPL-3.0-only). [LICENSE](LICENSE) and [NOTICE](NOTICE) match the release kit. Full license text is embedded in About. Do not add files inside the strict update ZIP: publish LICENSE, NOTICE and corresponding source beside the binary archive in the same release. Maintain access to corresponding source at no additional charge.
 
-No project-wide license is selected. The absence of a LICENSE file does not grant public reuse rights. Existing upstream code remains under its respective licenses; no blanket relicensing is intended.
-
-Before public distribution: inventory authored and third-party files, verify exact upstream terms, notices and any source/offer obligations, check Microsoft redistributables and applicable media restrictions, select a license for owned code with owner approval, document exceptions and review release contents. Keep original license files intact. Review each distinct package. This document is not legal clearance.
+Third-party tools, engine, codecs and system components retain their own terms. The Builder archive does not bundle CEF/Chromium trees, engine SDK/Runtime or system binaries. Review resource provenance and terms for separate distributions. This is not a legal opinion.

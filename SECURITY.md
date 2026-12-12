@@ -4,18 +4,14 @@
 
 ## Русский
 
-Поддерживаемых публичных релизов пока нет. Preview-сборки экспериментальные. Об уязвимостях сообщать владельцу приватно через доступный закрытый канал GitHub. Не публиковать подробности эксплуатации, учётные данные и личные логи. Если приватный канал не настроен, запросить его у владельца. Срок ответа и вознаграждение не обещаются.
+0.1.0 подготовлен к первому выпуску; публичный канал сопровождения пока не открыт. Сообщайте об уязвимостях приватно владельцу через доступный закрытый канал GitHub; если его нет, запросите безопасный канал без деталей эксплуатации. Не размещайте секреты и личные логи в issues. Срок ответа и вознаграждение не обещаются.
 
-Защищать целостность пространств, исполнение команд, скачиваемые инструменты и происхождение патчей. Установка и разрушительные операции требуют согласия.
-
-До публичного запуска настроить приватное сообщение об уязвимостях и опубликовать политику поддерживаемых версий/обновлений.
+Скачивайте только из официального релиза, сверяйте SHA-256. EXE неподписан; хеш не заменяет цифровую подпись. Обновление проверяет манифест и список файлов, требует согласия, создаёт резервную копию. Реальное сетевое обновление пока не испытано. Не отключайте TLS и защиту ОС. Перед публикацией владелец должен настроить приватное сообщение об уязвимостях.
 
 ---
 
 ## English
 
-No publicly supported releases yet. Treat all preview builds as experimental. Report vulnerabilities privately to the repository owner through an available private GitHub channel; do not post exploit details, credentials or personal logs in issues. If private reporting is not enabled, ask the owner for a secure channel first. Do not promise response times or a bounty.
+0.1.0 is prepared for the first release; the public maintenance channel is not open yet. Report vulnerabilities privately to the owner via an available private GitHub channel; if unavailable, request a secure channel without exploit details. Do not post secrets or personal logs in issues. No response-time or bounty promise.
 
-Protect workspace integrity, command execution, downloaded tooling and patch provenance. Require explicit consent for installs and destructive actions.
-
-Before public launch, configure private vulnerability reporting and publish supported version/update policy.
+Download only from the official release and verify SHA-256. EXE is unsigned; hashes do not replace code signing. Updates validate manifest and allowed files, require consent and create backups. Live network update remains untested. Do not disable TLS or OS protection. Configure private vulnerability reporting before publication.

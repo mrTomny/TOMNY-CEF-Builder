@@ -8,3 +8,10 @@
 *.patch text eol=lf
 *.png binary
 *.zip binary
+*.ico binary
+# Exact release payload: do not normalize line endings (SHA-256 manifests).
+scripts/** -text
+release-tools/** -text
+documentation/** -text
+LICENSE -text
+NOTICE -text

@@ -4,20 +4,28 @@
 
 ## Русский
 
-Локальный прототип: PowerShell и Windows Forms. Исходники ещё не импортированы, репозиторий не запускается и не предоставляет установщик.
+### Запускатель
+После импорта исходников клонируйте репозиторий в отдельный каталог. Windows x64, Windows PowerShell 5.1, системный .NET Framework 4.x и 64-битный csc.exe. Chromium, Git и Visual Studio не нужны именно для сборки запускателя (Git нужен для клонирования). EXE не должен существовать до запуска команды.
 
-Импортировать только согласованные скрипты, тесты, UI-ресурсы и обезличенные настройки. Не направлять тесты разработки на активную сборку; использовать одноразовое пространство.
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\TOMNY-CEF-BuildLauncher.ps1" -Output "$PWD\TOMNY CEF Builder.exe" -Icon "$PWD\scripts\TOMNY-CEF-Builder.ico"
+```
 
-Целевая диагностика Git, Visual Studio Build Tools, Windows SDK, закреплённых depot_tools и Python upstream должна учитывать требования конкретной ревизии. Контроллер должен поддерживать dry-run/test/status, загрузку, подготовку, сборку, паузу/возобновление и упаковку с явными кодами выхода. Текущий UI запускается установленным TOMNY-CEF-Build.ps1 -Action UI. Точные пути и команды — после импорта.
+Оставьте scripts рядом с EXE. Не изменяйте байты файлов принятого релиза: манифесты зависят от SHA-256. release-tools содержит точный комплект экспорта принятого патча; его install/rollback предназначены для указанной версии, не для чистого checkout. Для официального экспорта из принятой установленной среды используйте release-tools/export-release.ps1 с параметрами -Root и -Destination (новая папка). Не запускайте на активной компиляции.
+
+Для сборки CEF отдельно требуются Git for Windows, Python 3 x64 3.9+, Visual Studio / Build Tools 2026 C++, Windows SDK, закреплённые depot_tools и достаточное место. Проверяйте совместимость выбранной ревизии. Полный цикл новой среды не принят.
 
 ---
 
 ## English
 
-The current Builder prototype uses PowerShell and Windows Forms on Windows. Source import is pending; this repository is not yet runnable. Do not clone it expecting a working installer.
+### Launcher
+After source import, clone into a separate directory. Windows x64, Windows PowerShell 5.1, system .NET Framework 4.x and its 64-bit csc.exe are required. Chromium, Git and Visual Studio are not required for compiling the launcher itself (Git is needed to clone). The output EXE must not exist.
 
-When importing: stage only approved controller scripts, tests, UI assets and sanitized configuration. Preserve the existing live workspace; do not point development tests at it. Use a disposable workspace for test runs.
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\TOMNY-CEF-BuildLauncher.ps1" -Output "$PWD\TOMNY CEF Builder.exe" -Icon "$PWD\scripts\TOMNY-CEF-Builder.ico"
+```
 
-Target prerequisite detection: Git, supported Visual Studio Build Tools, compatible Windows SDK, pinned depot_tools and upstream Python; verify requirements for the selected CEF revision rather than assume they are universal.
+Keep scripts beside the EXE. Preserve accepted release file bytes; manifests depend on SHA-256. release-tools contains the exact accepted patch export kit; install/rollback target the specified installed version, not a clean checkout. For official export from an accepted installed workspace use release-tools/export-release.ps1 with -Root and -Destination (new directory). Do not run during active compilation.
 
-The controller should expose dry-run/test/status, download, prepare, compile, pause/resume and package actions with explicit exit codes. The current local UI is started with the installed TOMNY-CEF-Build.ps1 -Action UI; exact commands and paths will be documented after source import.
+Building CEF separately requires Git for Windows, Python 3 x64 3.9+, Visual Studio / Build Tools 2026 C++, Windows SDK, pinned depot_tools and sufficient disk space. Verify selected revision compatibility. Fresh-workspace end-to-end compilation is not accepted yet.

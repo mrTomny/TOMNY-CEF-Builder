@@ -4,26 +4,26 @@
 
 ## Русский
 
-Перечень для будущей проверки, не полный комплект лицензионных уведомлений.
+GPL-3.0-only относится к собственному коду Builder. Присланный бинарный ZIP содержит запускатель, скрипты, иконку и манифест, но не системные бинарники, инструменты или движок.
 
-- CEF: https://github.com/chromiumembedded/cef — сохранять исходную лицензию и уведомления.
-- Chromium: https://chromium.googlesource.com/chromium/src/ — компоненты имеют отдельные лицензии; собирать уведомления для фактически распространяемых артефактов.
-- depot_tools: https://chromium.googlesource.com/chromium/tools/depot_tools/ — проверить условия при распространении инструментов.
-- Visual Studio / Windows SDK / runtime Microsoft: проверить правила распространения; возможность установки не означает право распространять.
-- PowerShell и .NET/Windows Forms: зафиксировать зависимости и условия; не включать системные бинарные файлы по умолчанию.
+- CEF — https://github.com/chromiumembedded/cef
+- Chromium — https://chromium.googlesource.com/chromium/src/
+- depot_tools — https://chromium.googlesource.com/chromium/tools/depot_tools/
+- Git, Python, Windows PowerShell, .NET Framework, Visual Studio, Windows SDK — отдельные зависимости; не включены как распространяемые бинарники.
+- FFmpeg и Widevine — условия относятся к фактически собираемым/распространяемым компонентам движка.
 
-Для каждой зависимости записать название, версию, источник, лицензию, обязательные уведомления, артефакты и решение проверки. Сохранять оригинальные уведомления. Бинарные файлы этим документом не одобрены.
+Сохраняйте оригинальные лицензии и уведомления. Отдельно проверяйте происхождение ресурсов и каждый SDK/Runtime/движок перед распространением. Этот документ — перечень границ поставки, не полное юридическое разрешение.
 
 ---
 
 ## English
 
-This is a tracking document, not a complete redistribution notice.
+GPL-3.0-only applies to Builder's own code. The supplied binary ZIP contains the launcher, scripts, icon and manifest, but not system binaries, toolchains or the engine.
 
-- CEF: https://github.com/chromiumembedded/cef — upstream license and notices must be retained as required.
-- Chromium: https://chromium.googlesource.com/chromium/src/ — many components have independent licenses; collect notices from the exact shipped artifacts.
-- depot_tools: https://chromium.googlesource.com/chromium/tools/depot_tools/ — verify terms if redistributing any tooling.
-- Microsoft Visual Studio / Windows SDK / runtime components: review applicable redistribution terms; installation availability is not redistribution permission.
-- PowerShell and .NET/Windows Forms: record dependencies and terms for any redistributed components. Do not bundle system binaries by default.
+- CEF — https://github.com/chromiumembedded/cef
+- Chromium — https://chromium.googlesource.com/chromium/src/
+- depot_tools — https://chromium.googlesource.com/chromium/tools/depot_tools/
+- Git, Python, Windows PowerShell, .NET Framework, Visual Studio, Windows SDK — separate dependencies; not bundled as redistributed binaries.
+- FFmpeg and Widevine — terms apply to the engine components actually built/distributed.
 
-For every shipped dependency record name, exact version, source, license, applicable notice text, artifacts and review decision. Preserve original upstream notices. No binaries are approved by this document.
+Preserve original licenses and notices. Review resource provenance and each SDK/Runtime/engine separately before redistribution. This is a package-boundary inventory, not legal clearance.

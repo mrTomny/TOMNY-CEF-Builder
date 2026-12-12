@@ -36,3 +36,10 @@ __pycache__/
 Thumbs.db
 .DS_Store
 /settings.local.json
+
+# Builder local configuration and backups
+/configs/
+/.builder-update-backups/
+/.builder-license-backups/
+/.builder-*/
+/release-manifest.json

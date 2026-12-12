@@ -4,40 +4,34 @@
 
 ## Русский
 
-Все пункты открыты до появления доказательств. Приватный Preview не является публичным релизом.
+- [x] Версия 0.1.0 и GPL-3.0-only утверждены.
+- [x] RC4, Sandbox до GPL-интеграции, GPL-интеграция приняты владельцем.
+- [x] Комплект 4/4 SHA-256; 30/30 исходников совпадают с бинарным ZIP; 20/20 offline Python.
+- [x] Предварительный аудит трёх прежних коммитов и известных шаблонов секретов.
+- [ ] Импорт точных исходников и инструментов; проверить итоговое дерево и коммит.
+- [ ] Повторить запуск именно лицензированного ZIP на чистой Windows.
+- [ ] Проверить происхождение ресурсов, права распространения, приватный канал безопасности.
+- [ ] Владелец явно согласовал публичный доступ и публикацию.
+- [ ] Тег v0.1.0 на проверенном исходном коммите; загрузить пять файлов вместе.
+- [ ] Проверить анонимное скачивание, digest и реальное RC4 → 0.1.0 в отдельной копии.
+- [ ] Полный цикл загрузки/сборки/упаковки новой среды (не испытан).
 
-- [ ] Версия/тег, коммит и рабочее дерево проверены.
-- [ ] Записано происхождение upstream, инструментов и конфигурация.
-- [ ] Нет секретов, личных путей и несогласованных ресурсов.
-- [ ] Автотесты пройдены; ошибки и пропуски зафиксированы.
-- [ ] Приёмка чистой Windows x64 пройдена; среда и журналы записаны.
-- [ ] Пауза/возобновление, закрытие UI, восстановление после сбоя и лимиты проверены в одноразовом пространстве.
-- [ ] Изоляция версий/путей, установка и откат проверены без изменения чужих пространств.
-- [ ] Реальный сквозной цикл загрузки, сборки и упаковки проверен для поддерживаемых версий.
-- [ ] Состав файлов и уведомления проверены; лицензия и распространение согласованы владельцем.
-- [ ] SHA256SUMS и манифест созданы и независимо проверены.
-- [ ] Примечания релиза отражают ограничения, нет неподтверждённых заявлений о скорости/безопасности.
-- [ ] Владелец согласовал публикацию и изменение приватности.
-
-Отметки одинаковых проверок в двух языковых разделах синхронизируются.
+Непроверенные сценарии не считать PASS. Не добавлять LICENSE внутрь строгого ZIP обновления. Если владелец публикует до сквозной приёмки, явно указать ограничения в release notes.
 
 ---
 
 ## English
 
-All unchecked until evidence is attached. Private preview is not a public release.
+- [x] Version 0.1.0 and GPL-3.0-only approved.
+- [x] RC4, pre-license Sandbox and GPL integration accepted by owner.
+- [x] Kit SHA-256 4/4; source/binary parity 30/30; offline Python 20/20.
+- [x] Preliminary audit of the three previous commits and known secret patterns.
+- [ ] Import exact source and tools; verify resulting tree and commit.
+- [ ] Repeat first run of the licensed ZIP on clean Windows.
+- [ ] Review resource provenance, redistribution rights and private security channel.
+- [ ] Owner explicitly approves public visibility and publication.
+- [ ] Tag v0.1.0 at verified source commit; upload five assets together.
+- [ ] Verify anonymous downloads, digest and live RC4 → 0.1.0 on a separate copy.
+- [ ] Complete fresh-workspace download/build/package cycle (untested).
 
-- [ ] Exact version/tag and source commit recorded; working tree reviewed.
-- [ ] Upstream/toolchain provenance and build configuration recorded.
-- [ ] No secrets, personal paths or unapproved assets in source or package.
-- [ ] Automated tests pass; failures/skips explicitly documented.
-- [ ] Clean Windows x64 acceptance passes; logs and environment recorded.
-- [ ] Pause/resume, UI close, crash recovery and limits validated in disposable workspace.
-- [ ] Version/path isolation and installer/rollback tested; no mutation of unrelated workspace.
-- [ ] Real end-to-end download/build/package validated for supported versions.
-- [ ] Exact shipped files and third-party notices reviewed; owner approves project license and redistribution.
-- [ ] SHA256SUMS and manifest generated and independently checked.
-- [ ] Release notes accurately describe limitations; no unsupported performance/security claims.
-- [ ] Owner approves publishing and visibility change.
-
-Synchronize completion of the same checks in both language sections.
+Never mark untested scenarios PASS. Do not add LICENSE inside the strict update ZIP. If owner publishes before end-to-end acceptance, explicitly state limitations in release notes.

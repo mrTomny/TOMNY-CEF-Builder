@@ -4,40 +4,32 @@
 
 ## Русский
 
-Этапы предварительные, сроки не обещаются.
-
 | Этап | Состояние |
 |---|---|
-| Контроллер, ЦП/приоритет, журналы, подготовка исходников | Локальный прототип использовался |
-| Первая компиляция | В процессе |
-| Уведомления | Подготовлены, приёмка Windows ожидается |
-| Safe Builder Preview: тёмный UI, накопленный прогресс и отдельный планировщик | Подготовлен, не установлен на активную сборку |
-| Release Builder | План |
-| Динамическое определение ревизий и совместимости | План |
-| Изолированные пространства нескольких версий | План |
-| Установка зависимостей с согласием | План |
-| Адаптивное управление ресурсами и температурой | Исследование |
-| Чистая Windows, лицензии, публичный Preview | План |
+| Контроллер, ресурсы, мониторинг, EXE, настройки GN, дистрибутивы | Реализованы, проверены отдельные сценарии |
+| Первый запуск, проверка совместимости, создание среды | Приняты |
+| Реестр сред | Принят RC4 |
+| GPL v3 и комплект 0.1.0 | Приняты владельцем |
+| Импорт исходников, аудит, публикация | Текущий этап |
+| Реальное обновление, повторная Sandbox-проверка лицензированного ZIP | Предстоит |
+| Полный цикл новой среды | Не испытан |
+| Сопровождение, дополнительные версии | После приёмки; без обещания сроков |
 
-Сначала завершить базовую сборку. Не менять рабочий процесс ради UI; публичные заявления требуют доказательств.
+Не менять готовый движок ради UI; CEF 160 отложен.
 
 ---
 
 ## English
 
-Milestones are provisional; no promised dates.
-
 | Phase | Status |
 |---|---|
-| Local controller, CPU/priority controls, logs, source preparation | Local prototype exercised |
-| First compilation | In progress |
-| Notifications | Add-on prepared; Windows acceptance pending |
-| Safe Builder Preview: dark UI, cumulative progress, isolated planner | Prepared; not installed on active build |
-| Release Builder | Planned |
-| Dynamic revision discovery and compatibility resolution | Planned |
-| Multi-version isolated workspaces | Planned |
-| Prerequisite setup with explicit consent | Planned |
-| Adaptive resource / thermal telemetry and control | Research |
-| Clean Windows tests, license review, public preview | Planned |
+| Controller, resources, monitoring, EXE, GN settings, distributions | Implemented; specific scenarios tested |
+| First run, compatibility checks, bootstrap | Accepted |
+| Workspace registry | RC4 accepted |
+| GPL v3 and 0.1.0 release kit | Owner accepted |
+| Source import, audit, publication | Current stage |
+| Live update, repeat Sandbox check of licensed ZIP | Pending |
+| End-to-end new workspace build | Untested |
+| Maintenance and additional revisions | After acceptance; no promised dates |
 
-Do not change a working active build just to advance the UI. Finish the baseline first. Public claims require evidence.
+Do not modify a working engine for UI changes; CEF 160 deferred.
