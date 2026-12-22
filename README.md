@@ -9,7 +9,7 @@
 Графический менеджер подготовки и сборки Chromium Embedded Framework (CEF) от TOMNY Labs. Windows x64, переносимый комплект, GPL-3.0-only.
 
 ### 0.1.0
-Функциональность принята владельцем; первый запуск финальной версии до интеграции лицензии прошёл Windows Sandbox (10/10), интеграция GPL — 13/13 на Windows. Релизный комплект сформирован. Публикация и проверка сетевого обновления ещё впереди.
+Функциональность принята владельцем; первый запуск финальной версии до интеграции лицензии прошёл Windows Sandbox (10/10), интеграция GPL — 13/13 на Windows. Релиз 0.1.0 опубликован. Проверка сетевого обновления ещё впереди.
 
 - Выбор и проверка совместимых ревизий, подготовка отдельной рабочей среды.
 - Реестр рабочих сред, выбор при запуске, независимые настройки.
@@ -20,7 +20,7 @@
 - Полный текст GPL v3 в окне «О программе».
 
 ### Установка
-После публикации скачайте [релиз v0.1.0](https://github.com/mrTomny/TOMNY-CEF-Builder/releases/tag/v0.1.0), проверьте SHA256SUMS.txt, распакуйте TOMNY-CEF-Builder-win-x64.zip целиком и запустите TOMNY CEF Builder.exe. EXE неподписан. Не отделяйте его от scripts. Первый запуск не требует готового Chromium. Для сборки движка нужны отдельные инструменты.
+Скачайте [релиз v0.1.0](https://github.com/mrTomny/TOMNY-CEF-Builder/releases/tag/v0.1.0), проверьте SHA256SUMS.txt, распакуйте TOMNY-CEF-Builder-win-x64.zip целиком и запустите TOMNY CEF Builder.exe. EXE неподписан. Не отделяйте его от scripts. Первый запуск не требует готового Chromium. Для сборки движка нужны отдельные инструменты.
 
 ### Ограничения
 Автоматическая подготовка ограничена CEF 8127 / Chromium 158.0.8127.108. Другие ветки доступны справочно; полный цикл загрузки и компиляции новой среды и реальное обновление через GitHub пока не испытаны. Это не готовый движок и не браузер. Локальные патчи движка не переносятся автоматически. 
@@ -38,7 +38,7 @@
 A graphical manager for preparing and building Chromium Embedded Framework (CEF), by TOMNY Labs. Windows x64, portable package, GPL-3.0-only.
 
 ### 0.1.0
-Owner acceptance completed; the final build before license integration passed Windows Sandbox first-run acceptance (10/10), and GPL integration passed 13/13 on Windows. Release assets are prepared. Publication and a live network update test are pending.
+Owner acceptance completed; the final build before license integration passed Windows Sandbox first-run acceptance (10/10), and GPL integration passed 13/13 on Windows. Release 0.1.0 is published. A live network update test is still pending.
 
 - Compatible revision discovery and validation, isolated workspace bootstrap.
 - Persistent workspace registry, startup selection and independent settings.
@@ -49,7 +49,7 @@ Owner acceptance completed; the final build before license integration passed Wi
 - Full offline GPL v3 text in About.
 
 ### Installation
-Once published, download [release v0.1.0](https://github.com/mrTomny/TOMNY-CEF-Builder/releases/tag/v0.1.0), verify SHA256SUMS.txt, extract all of TOMNY-CEF-Builder-win-x64.zip and launch TOMNY CEF Builder.exe. The executable is unsigned. Keep scripts beside it. First-run UI requires no prepared Chromium tree; building the engine needs separate tooling.
+Download [release v0.1.0](https://github.com/mrTomny/TOMNY-CEF-Builder/releases/tag/v0.1.0), verify SHA256SUMS.txt, extract all of TOMNY-CEF-Builder-win-x64.zip and launch TOMNY CEF Builder.exe. The executable is unsigned. Keep scripts beside it. First-run UI requires no prepared Chromium tree; building the engine needs separate tooling.
 
 ### Limitations
 Automatic bootstrap is restricted to CEF 8127 / Chromium 158.0.8127.108. Other branches are informational; full download and compilation from a fresh workspace and a live GitHub update remain untested. This is not a ready-made engine or browser. Local engine patches are not automatically transferred.
