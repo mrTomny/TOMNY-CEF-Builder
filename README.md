@@ -19,6 +19,18 @@
 - Проверка обновлений, SHA-256, подтверждение установки и откат.
 - Полный текст GPL v3 в окне «О программе».
 
+### 0.2.0 — разработка, состояние на 24.12.2026
+
+**Текущий публичный выпуск — 0.1.0.** В рабочей среде автора ветка 0.2.0-alpha.7.6.6 с последующими локальными изменениями уже используется для реальных сборок TOMNY CEF.
+
+- Выбор отдельных компонентов сборки (включая только `libcef.dll`), инкрементальная компиляция без обязательного Clean.
+- SSD-линковка с подготовкой входов, проверкой целостности, безопасной публикацией готовых файлов и резервной копией; пути задаются настройками, не привязаны к конкретной букве диска.
+- Упаковка комплекта после замены выбранных компонентов, создание SDK/Runtime и ZIP; практический цикл Package 15 пройден.
+- Компактная история сборок: один активный сеанс, один резерв и журналы; незавершённые операции сохраняются для восстановления.
+- Адаптивная политика памяти: системный резерв 2 Гб по умолчанию с возможностью настройки, расчёт количества задач и оценка необходимого commit перед SSD-линковкой по истории успешных сборок.
+
+Последняя политика памяти прошла 102 доступных автоматических проверки; ещё 14 не запустились из-за отсутствия вспомогательных инструментов LLVM. Реальная линковка с обновлённым алгоритмом требует следующей обычной сборки. Испытания нового комплекта в чистой Windows, лицензионный аудит и публикация 0.2.0 впереди. Локальные изменения и новый комплект исходников пока не экспортированы в этот репозиторий.
+
 ### Установка
 Скачайте [релиз v0.1.0](https://github.com/mrTomny/TOMNY-CEF-Builder/releases/tag/v0.1.0), проверьте SHA256SUMS.txt, распакуйте TOMNY-CEF-Builder-win-x64.zip целиком и запустите TOMNY CEF Builder.exe. EXE неподписан. Не отделяйте его от scripts. Первый запуск не требует готового Chromium. Для сборки движка нужны отдельные инструменты.
 
@@ -47,6 +59,18 @@ Owner acceptance completed; the final build before license integration passed Wi
 - SDK/Runtime packaging, integrity and launch checks.
 - Update checks, SHA-256 verification, installation confirmation and rollback.
 - Full offline GPL v3 text in About.
+
+### 0.2.0 — in development, as of 2026-12-24
+
+**The current public release remains 0.1.0.** The author's development environment uses 0.2.0-alpha.7.6.6 with subsequent local changes for actual TOMNY CEF builds.
+
+- Selective component builds (including only `libcef.dll`) and incremental compilation without mandatory Clean.
+- SSD linking with verified staged inputs, safe output publication and a reserve copy; workspace paths are configurable rather than fixed drive letters.
+- Package selection after replacing components, SDK/Runtime and ZIP; the Package 15 build/package cycle was completed.
+- Compact build history: one active session, one reserve and reports; incomplete operations remain recoverable.
+- Adaptive memory policy: configurable 2 GB default system reserve, compile job calculation, and estimated commit headroom for SSD linking based on successful history.
+
+102 available automated checks passed for the latest memory-policy change; 14 could not start because auxiliary LLVM tools were missing. Actual linking with the new policy awaits the next normal build. Clean-Windows acceptance of the new kit, licensing review and publication of 0.2.0 are pending. Local changes and a new corresponding-source package have not yet been exported to this repository.
 
 ### Installation
 Download [release v0.1.0](https://github.com/mrTomny/TOMNY-CEF-Builder/releases/tag/v0.1.0), verify SHA256SUMS.txt, extract all of TOMNY-CEF-Builder-win-x64.zip and launch TOMNY CEF Builder.exe. The executable is unsigned. Keep scripts beside it. First-run UI requires no prepared Chromium tree; building the engine needs separate tooling.
